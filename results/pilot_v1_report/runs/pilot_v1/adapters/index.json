@@ -1,0 +1,47 @@
+{
+ "photo_s0": {
+  "path": "/content/drive/MyDrive/MMHG/runs/pilot_v1/adapters/photo_s0.pt",
+  "hash": "0faa54c46b40928ec5b484173d77e92dab211b63470a3aded2ddf4a13a9a9bea",
+  "final_loss_mean50": 0.023305554427206516,
+  "first_loss_mean50": 0.02347477965056896,
+  "n_params": 147456,
+  "seconds": 637.7148869037628,
+  "reused": true
+ },
+ "blur_s0": {
+  "path": "/content/drive/MyDrive/MMHG/runs/pilot_v1/adapters/blur_s0.pt",
+  "hash": "55c83edd5a6bf39a6625167abd47a01d6594c1286e904a38f98ddc3a400a9f99",
+  "final_loss_mean50": 0.027133546527475117,
+  "first_loss_mean50": 0.03432878956198692,
+  "n_params": 147456,
+  "seconds": 639.7341406345367,
+  "reused": true
+ },
+ "scale_s0": {
+  "path": "/content/drive/MyDrive/MMHG/runs/pilot_v1/adapters/scale_s0.pt",
+  "hash": "1e88c7ce821b16733ee26d4568ef9ff5edfe42522b199c3ddd6a11eab15c6dcc",
+  "final_loss_mean50": 0.02465249925851822,
+  "first_loss_mean50": 0.03294094383716583,
+  "n_params": 147456,
+  "seconds": 639.9103193283081,
+  "reused": true
+ },
+ "combo_s0": {
+  "path": "/content/drive/MyDrive/MMHG/runs/pilot_v1/adapters/combo_s0.pt",
+  "hash": "78c35fa5f72035fb66f402dee5a4304c62f6ae51156ac124e372143d81f75a4f",
+  "final_loss_mean50": 0.026210647746920585,
+  "first_loss_mean50": 0.03519555278122425,
+  "n_params": 147456,
+  "seconds": 639.9942245483398,
+  "reused": true
+ },
+ "joint_s0": {
+  "path": "/content/drive/MyDrive/MMHG/runs/pilot_v1/adapters/joint_s0.pt",
+  "hash": "b0a5cca7e21034e2a4a942f5c0f1d092544b121055368d989ab7233cceb0de8a",
+  "final_loss_mean50": 0.02665865169838071,
+  "first_loss_mean50": 0.029056891202926635,
+  "n_params": 147456,
+  "seconds": 625.9815444946289
+ },
+ "_noop_unchanged_after_training": true
+}

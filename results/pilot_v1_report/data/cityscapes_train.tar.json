@@ -1,0 +1,9 @@
+{
+ "images": 2975,
+ "trainId_labels": 2975,
+ "cities": 18,
+ "images_without_label": 0,
+ "polygon_crosscheck": "mismatch on ['tubingen_000050_000019_gtFine_labelIds.png', 'stuttgart_000143_000019_gtFine_labelIds.png', 'monchengladbach_000000_031005_gtFine_labelIds.png']; all labels regenerated from polygons",
+ "tar": "/content/drive/MyDrive/MMHG/data/cityscapes_train.tar",
+ "tar_bytes": 7009095680
+}

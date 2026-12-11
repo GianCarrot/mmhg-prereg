@@ -1,0 +1,35 @@
+{
+ "records": {
+  "train_photo_s0": {
+   "seconds": 566.9634788100001,
+   "calls": 1,
+   "peak_mem_mb": 4917.91064453125,
+   "device": "NVIDIA L4"
+  },
+  "train_blur_s0": {
+   "seconds": 566.215718187,
+   "calls": 1,
+   "peak_mem_mb": 4918.47314453125,
+   "device": "NVIDIA L4"
+  },
+  "train_scale_s0": {
+   "seconds": 566.4129081239998,
+   "calls": 1,
+   "peak_mem_mb": 4919.6123046875,
+   "device": "NVIDIA L4"
+  },
+  "train_combo_s0": {
+   "seconds": 566.501840934,
+   "calls": 1,
+   "peak_mem_mb": 4920.20263671875,
+   "device": "NVIDIA L4"
+  },
+  "train_joint_s0": {
+   "seconds": 566.646102016,
+   "calls": 1,
+   "peak_mem_mb": 4920.4052734375,
+   "device": "NVIDIA L4"
+  }
+ },
+ "gpu_hours_total": 0.7868722355752777
+}

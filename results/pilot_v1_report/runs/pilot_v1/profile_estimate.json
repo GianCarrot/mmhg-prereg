@@ -1,0 +1,11 @@
+{
+ "device": "NVIDIA L4",
+ "sec_per_step": 0.3234920888399938,
+ "sec_per_inference": 0.10225106559992128,
+ "peak_mem_mb_train": 4913.2021484375,
+ "est_gpu_hours_adapters": 0.8985891356666494,
+ "est_gpu_hours_utilities": 0.3488465521383981,
+ "cap_gpu_hours": 12,
+ "note": "measured on this machine; base training on T and setup not included",
+ "est_total": 1.2474356878050474
+}

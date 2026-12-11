@@ -1,0 +1,23 @@
+{
+ "num_classes": 7,
+ "n_rows": 10680,
+ "config_hash": "f3c45860824b",
+ "dry_run": false,
+ "manifest_hash": "7b19324cb3c07a02554635e5d8987c6ba1d3004e496ac32e277949b98e13b426",
+ "probe_order_hash": "84e3871a28fbaf02708714f33104b23b8a0002f735d361ad7dfe1cc1d2fddc89",
+ "s2corr_commit": "eb5802df237b8d677405df4586145f8215f33c54",
+ "base_weights": "/content/drive/MyDrive/MMHG/base_T/model_final.pth",
+ "base_sha256": "977fb4406d25942f19952b0460f96c60db0f3057266e73295e5b72547b81a1a9",
+ "eva_sha256": "4aab21dd652dc19aab7ff2302e5a07582d7838e8a3b26c80d697115fb0c6ddf0",
+ "backbone": "EVA02-CLIP-B-16",
+ "vocab_hash": "01dc259fe8e36ffe29449bdafc3cc17310f01495863cf1c32b62e2bfd8d10065",
+ "rank": 4,
+ "alpha": 4,
+ "candidate_hashes": {
+  "photo_s0": "db7036bbb9a80a756a679da1599a69bddb550737c2e4d7c311c041551e8a38e9",
+  "blur_s0": "33eb5c341947aa18ce78bfdd4b6731befb5d61bb927085978db97e62c46d23d8",
+  "scale_s0": "835ef9d990b345c5f961fd1658831d39e09b30089ed88c9727be2ca4196c7739",
+  "combo_s0": "f57ea6ee4f6b5e14f27492bf983608b3f5f60bd9f917bc23b8645156b0e11111",
+  "joint_s0": "ffe07db94dcd4a375ea07a29babc55167897a481c67f257322f293fdac125133"
+ }
+}
